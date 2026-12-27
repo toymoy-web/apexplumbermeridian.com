@@ -256,3 +256,5 @@ main h2 + p,main h3 + p{margin-top:0}
   .panel-card,.callout-card,.insight-card,.localnote{padding:28px 22px;border-radius:16px}
 }
 @media(max-width:480px){.container{padding:0 1rem}.logo{font-size:1.12rem}.logo img{height:42px}}
+/* keep tables on the problem pages inside the screen on phones */
+@media (max-width:768px){table.np-fit{min-width:0 !important;width:100% !important;table-layout:auto}table.np-fit th,table.np-fit td{overflow-wrap:anywhere;word-break:normal}}
